@@ -79,14 +79,14 @@ node index.js list
 
 ### N2 – Modular Calculator
 ![N2 output](set1/n2-calculator/screenshots/add.png)
-(set1/n2-calculator/screenshots/divide.png)
-(set1/n2-calculator/screenshots/subtract.png)
+![N2 output](set1/n2-calculator/screenshots/divide.png)
+![N2 output](set1/n2-calculator/screenshots/subtract.png)
 
 ### N3 – File Manager
 ![N3 output](set1/n3-file-manager/screenshots/create.png)
-(set1/n3-file-manager/screenshots/delete.png)
-(set1/n3-file-manager/screenshots/list.png)
-(set1/n3-file-manager/screenshots/read.png)
+![N3 output](set1/n3-file-manager/screenshots/delete.png)
+![N3 output](set1/n3-file-manager/screenshots/list.png)
+![N3 output](set1/n3-file-manager/screenshots/read.png)
 
 ---
 
