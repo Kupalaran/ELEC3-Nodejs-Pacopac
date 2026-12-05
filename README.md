@@ -22,6 +22,16 @@ This repository holds my Node.js activities for the ELEC 3 self-paced assignment
 
 ---
 
+## Set 2 – Web Servers and APIs
+
+| Activity | Description | Folder |
+| --- | --- | --- |
+| N4 – Basic HTTP Server | HTTP server built with the `http` module that serves HTML pages for `/`, `/about`, and `/contact`, and returns a `404` page for any other URL. | [Open N4](set2/n4-server) |
+| N5 – REST-style API (Students) | Students API with GET, POST, PUT, and DELETE endpoints. Data is kept in an in-memory array. Endpoints are listed in the [N5 README](set2/n5-api/README.md). | [Open N5](set2/n5-api) |
+| N6 – Middleware and API Testing | The students API extended with a logger middleware (method, URL, date/time) and a JSON middleware that sets `Content-Type` for every response. Endpoints were tested with an API client. | [Open N6](set2/n6-middleware) |
+
+---
+
 ## How to Run the Activities
 
 1. Install Node.js (which includes npm) and Git.
@@ -31,7 +41,7 @@ This repository holds my Node.js activities for the ELEC 3 self-paced assignment
    ```
 3. Go into the repository folder:
    ```bash
-   cd ELEC3-Nodejs-Surname
+   cd ELEC3-Nodejs-Pacopac
    ```
 4. Make sure you are on `main` (merged sets) or switch to a set branch:
    ```bash
@@ -70,6 +80,51 @@ node index.js list
 
 **Note:** Run `npm install` inside N1 before `npm start`, because `node_modules` is not stored in this repository. N3 keeps its files in its own `files` folder.
 
+**Set 2 commands:**
+
+All Set 2 servers use port `8000`, so run one at a time (stop it with `Ctrl + C`).
+
+```bash
+# N4 - Basic HTTP Server
+cd set2/n4-server
+npm start
+# open http://localhost:8000, /about, /contact
+```
+
+```bash
+# N5 - REST-style API
+cd set2/n5-api
+npm start
+# API at http://localhost:8000/api/students
+```
+
+```bash
+# N6 - Middleware and API Testing
+cd set2/n6-middleware
+npm start
+# API at http://localhost:8000/api/students (each request is logged in the terminal)
+```
+
+**Students API endpoints (N5 and N6):**
+
+| Method | Endpoint | What it does |
+| --- | --- | --- |
+| GET | `/api/students` | Returns all students |
+| GET | `/api/students/:id` | Returns one student by id |
+| POST | `/api/students` | Adds a student (`name` and `course` required) |
+| PUT | `/api/students/:id` | Updates only the fields sent |
+| DELETE | `/api/students/:id` | Removes a student |
+
+Example JSON body for POST / PUT:
+
+```json
+{
+  "name": "Ana Garcia",
+  "course": "BSIT",
+  "yearLevel": 3
+}
+```
+
 ---
 
 ## Screenshots
@@ -88,18 +143,35 @@ node index.js list
 ![N3 output](set1/n3-file-manager/screenshots/list.png)
 ![N3 output](set1/n3-file-manager/screenshots/read.png)
 
+### N4 – Basic HTTP Server
+![N4 home page](set2/n4-server/screenshots/home.png)
+![N4 about page](set2/n4-server/screenshots/about.png)
+![N4 contact page](set2/n4-server/screenshots/contacts.png)
+![N4 404 page](set2/n4-server/screenshots/404.png)
+
+### N5 – REST-style API
+![N5 GET all students](set2/n5-api/screenshots/get.png)
+
+### N6 – Middleware and API Testing
+![N6 GET request](set2/n6-middleware/screenshots/get.png)
+![N6 POST request](set2/n6-middleware/screenshots/post.png)
+![N6 PUT request](set2/n6-middleware/screenshots/put.png)
+![N6 DELETE request](set2/n6-middleware/screenshots/delete.png)
+![N6 404 response](set2/n6-middleware/screenshots/404.png)
+
 ---
 
 ## Technologies Used
 
 - Node.js and npm
 - npm packages: `dayjs`, `nodemon` (dev)
-- Built-in modules: `fs`, `path`, `os`
+- Built-in modules: `fs`, `path`, `os`, `http`
+- REST API concepts: routing, HTTP methods, status codes, JSON, middleware
 - Git and GitHub (branches, commits, pull requests)
 - Visual Studio Code
 
 ---
 
-**Submitted by:** Your Full Name
+**Submitted by:** Pacopac, Ace M.
 
 **Section:** IV-BSIT A
